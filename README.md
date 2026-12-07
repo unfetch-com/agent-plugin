@@ -19,10 +19,10 @@ Access is read-only by default: a newly connected AI client cannot change campai
 ## Before you install
 
 1. [Sign in to Unfetch](https://unfetch.com/login).
-2. Create or select a brand, then open **Integrations** in that brand's navigation to connect its data sources. [Create a brand](https://unfetch.com/add-brand) if you do not have one yet.
-3. Confirm that your [team membership and brand access](https://unfetch.com/team) include every brand you want the assistant to use.
+2. Create or select a brand, then open **Integrations** in that brand's navigation to connect its data sources. [Create a brand](https://unfetch.com/create-brand) if you do not have one yet.
+3. Confirm that you are a member of every brand you want the assistant to use. A brand's admin adds people from **Settings > Members** inside that brand.
 
-OAuth opens automatically when a supported client connects. Access always follows your current Unfetch team membership and brand assignments.
+OAuth opens automatically when a supported client connects. Access always follows your current Unfetch brand memberships.
 
 ## Install in ChatGPT and Codex
 
@@ -75,6 +75,6 @@ Use the guided instructions on the [Unfetch plugin setup page](https://unfetch.c
 ## Access and privacy
 
 - Manage, limit, or revoke connected AI clients and their account access from [AI client settings](https://unfetch.com/ai-clients).
-- Manage members and brand access from [Team settings](https://unfetch.com/team).
+- Manage a brand's members from **Settings > Members** inside each brand.
 - Manage data-source connections from **Integrations** inside each brand.
 - Review the [privacy policy](https://unfetch.com/about/privacy) and [terms of service](https://unfetch.com/about/terms-of-service).

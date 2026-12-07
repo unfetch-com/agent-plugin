@@ -78,7 +78,7 @@
 							"description": "Discover the brands and reporting sources available to the user.",
 							"prompt": "List the brands I can access and show which reporting sources are connected for each one.",
 							"tools_triggered": "list_brands",
-							"expected_behavior": "Returns accessible brands with their names, exact brand IDs, team roles, and connected reporting sources."
+							"expected_behavior": "Returns accessible brands with their names, exact brand IDs, roles, and connected reporting sources."
 						},
 						{
 							"description": "Create a focused keyword-demand report for an accessible brand.",
