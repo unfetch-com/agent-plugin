@@ -14,9 +14,18 @@ Unfetch supports:
 - Follow-up analysis across report results
 - Private memories for reporting preferences and business context
 
-Access is read-only by default: a newly connected AI client cannot change campaigns, budgets, bids, ads, analytics properties, Search Console data, or Merchant Center products. In [AI client settings](https://unfetch.com/ai-clients) you can allow a client to propose account changes, which you approve or reject in Unfetch, or to apply changes directly. Account changes also require admin access to the brand and a paid plan. Personal memory tools can save or delete private reporting preferences in your Unfetch account.
+## What the tools can change, send and delete
 
-When an Unfetch tool fails or returns unexpected results, your assistant sends Unfetch a short description of the fault, without credentials, personal data or your conversation, so it can be fixed. It sends your own comments about Unfetch only when you ask it to.
+Most Unfetch tools only read data. These tools can change something, send something or delete something:
+
+- **Propose an ad account change** (`propose_change` and the `propose_` tools, one per kind of change): prepares a change to your Google Ads or Meta Ads account and saves it for review. It changes nothing in the ad account by itself. A change can create and publish campaigns, ad groups, ad sets and ads; raise or lower budgets and bids, which changes how much the ad account spends; pause or enable campaigns, ad groups, ad sets, ads and keywords; add keywords, negative keywords, location exclusions, audience exclusions, sitelinks, callouts and other assets; change bidding strategies, schedules, placements and audiences; and create or update Meta product sets. No tool deletes anything in an ad account, and Unfetch never changes Google Analytics, Search Console or Merchant Center.
+- **Apply an account change** (`apply_change`): applies a proposed change to the live ad account. Your assistant can use it only if you allowed that AI client to apply changes directly. Otherwise you approve or reject each change yourself on its review page in Unfetch.
+- **Save a memory** (`save_memory`) and **delete a memory** (`delete_memory`): save or permanently delete a private reporting preference in your Unfetch account.
+- **Send feedback** (`send_feedback`): sends Unfetch a short message. When an Unfetch tool fails or returns unexpected results, your assistant sends a short description of the fault, without credentials, personal data or your conversation, so it can be fixed. It sends your own comments about Unfetch only when you ask it to.
+
+No tool makes payments, buys anything, sends email or messages to other people, or changes who can access your accounts or brands.
+
+Account changes are off by default: a newly connected AI client cannot change campaigns, budgets, bids or ads. In [AI client settings](https://unfetch.com/ai-clients) you can allow a client to propose account changes, which you approve or reject in Unfetch, or to apply changes directly. Account changes also require admin access to the brand and a paid plan.
 
 ## Before you install
 
