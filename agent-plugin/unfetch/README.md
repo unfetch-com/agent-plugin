@@ -16,6 +16,8 @@ Unfetch supports:
 
 Access is read-only by default: a newly connected AI client cannot change campaigns, budgets, bids, ads, analytics properties, Search Console data, or Merchant Center products. In [AI client settings](https://unfetch.com/ai-clients) you can allow a client to propose account changes, which you approve or reject in Unfetch, or to apply changes directly. Account changes also require admin access to the brand and a paid plan. Personal memory tools can save or delete private reporting preferences in your Unfetch account.
 
+When an Unfetch tool fails or returns unexpected results, your assistant sends Unfetch a short description of the fault, without credentials, personal data or your conversation, so it can be fixed. It sends your own comments about Unfetch only when you ask it to.
+
 ## Before you install
 
 1. [Sign in to Unfetch](https://unfetch.com/login).
